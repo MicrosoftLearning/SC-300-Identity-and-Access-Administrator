@@ -225,7 +225,23 @@ After the users have been created, you will be prompted that the creation has su
 
 1. Open PowerShell from the Windows Start menu.
 
-    >**Note:** You need to have PowerShell version 7.2 or higher for this lab to function.  When PowerShell opens you will get a version at the top of the screen, if you are running and older version, follow the instructions on the screen to go to `https://aka.ms/PowerShell-Release?tag=7.3.9`. Scroll down to the assets section and select powershell-7.3.1-win-x64.msi. When the download has completed, select Open file. Install using all the defaults.
+    >**Note:** You need to have PowerShell version 7.2 or higher for this lab to function. Run the following command to check your current PowerShell version:
+    >
+    >```powershell
+    >$PSVersionTable.PSVersion
+    >```
+    >
+    >If you are running an older version, run the following command to install the latest version of PowerShell:
+    >
+    >```powershell
+    >winget install --id Microsoft.PowerShell --source winget
+    >```
+    >
+    >When the installation is complete, run the following command to start PowerShell 7:
+    >
+    >```powershell
+    >pwsh
+    >```
 
     **Lab Tip** - TouchType does not work with PowerShell well in the lab environment.  To work around this issue, you open Notepad in your lab environment. Next use the TouchType feature to place the script into Notepad, then finally use Copy & Paste to put the command into PowerShell.  Apologies for this extra step.
 
